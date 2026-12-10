@@ -1,2 +1,2 @@
-# Praktikum-jQuery-Logic
+# jQuery
 jQuery
